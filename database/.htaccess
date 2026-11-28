@@ -1,0 +1,16 @@
+# Deny direct access to SQL dumps and CLI seed scripts.
+<FilesMatch "\.(sql)$">
+  Require all denied
+</FilesMatch>
+
+<Files "seed.php">
+  Require all denied
+</Files>
+
+<Files "seed_events.php">
+  Require all denied
+</Files>
+
+<Files "phase1_check.php">
+  Require all denied
+</Files>

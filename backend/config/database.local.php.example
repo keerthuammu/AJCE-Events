@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+// Copy this file to database.local.php for local XAMPP / MariaDB.
+// database.local.php is gitignored and must never be deployed to production.
+
+define('DB_HOST', '127.0.0.1');
+define('DB_PORT', '3307');
+define('DB_NAME', 'ajce_event_management');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_CHARSET', 'utf8mb4');
